@@ -1,1 +1,2 @@
-Welcome to the Test2 wiki!
+# Wiki Test
+위키 작성 테스트입니다.
